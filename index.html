@@ -28,10 +28,10 @@
 </main>
 <footer class="footer"><div class="petal">✿</div><h2>With love, Parth & Teju</h2><p>WE CAN'T WAIT TO CELEBRATE WITH YOU</p><div class="petal">❧</div></footer>
 <script>
-const target=new Date('2027-02-15T09:00:00+05:30');
+const target=new Date('2027-02-15T00:00:00+05:30');
 function tick(){let n=Math.max(0,target-Date.now());const d=Math.floor(n/86400000);n%=86400000;const h=Math.floor(n/3600000);n%=3600000;const m=Math.floor(n/60000);const s=Math.floor(n%60000/1000);[['days',d],['hours',h],['minutes',m],['seconds',s]].forEach(([id,v])=>document.getElementById(id).textContent=String(v).padStart(2,'0'))}
 tick();setInterval(tick,1000);
 const params=new URLSearchParams(location.search),guest=params.get('to');if(guest&&guest!=='Guest')document.getElementById('guestLine').textContent='Dear '+guest+', you are warmly invited';
 document.getElementById('shareBtn').addEventListener('click',async()=>{const data={title:'Parth & Teju | Wedding Invitation',text:'With love, we invite you to celebrate the wedding of Parth & Teju on 15 February 2027.',url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(data.text+' '+data.url);alert('Invitation link copied!')}}catch(e){}});
-document.getElementById('saveBtn').addEventListener('click',()=>{const ics=['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT','DTSTART;TZID=Asia/Kolkata:20270215T090000','DTEND;TZID=Asia/Kolkata:20270215T120000','SUMMARY:Parth & Teju Wedding','DESCRIPTION:Wedding celebration of Parth & Teju','END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='Parth-and-Teju-Wedding.ics';a.click();URL.revokeObjectURL(a.href)});
+document.getElementById('saveBtn').addEventListener('click',()=>{const ics=['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT','DTSTART;VALUE=DATE:20270215','DTEND;VALUE=DATE:20270216','SUMMARY:Parth & Teju Wedding','DESCRIPTION:Wedding celebration of Parth & Teju','END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='Parth-and-Teju-Wedding.ics';a.click();URL.revokeObjectURL(a.href)});
 </script></body></html>
