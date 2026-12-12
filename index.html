@@ -11,25 +11,47 @@
 #intro:after{content:"";position:absolute;inset:25px;pointer-events:none;opacity:.16;background-image:radial-gradient(#e9c77d 1px,transparent 1.5px),radial-gradient(#e9c77d 1px,transparent 1.5px);background-position:0 0,17px 17px;background-size:34px 34px;mask-image:linear-gradient(90deg,#000,transparent 25%,transparent 75%,#000)}
 #intro.hide{opacity:0;visibility:hidden;pointer-events:none}
 .intro-box{width:min(94vw,470px);height:100%;max-height:900px;padding:clamp(42px,7vh,72px) 18px 26px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;isolation:isolate}
-.intro-box:before,.intro-box:after{content:"";position:absolute;width:76px;height:76px;border:1px solid #d9b66e;transform:rotate(45deg);opacity:.65;z-index:-1}
-.intro-box:before{top:24px;left:calc(50% - 38px)}.intro-box:after{bottom:20px;left:calc(50% - 38px)}
+.intro-box:before{content:"";position:absolute;top:24px;left:calc(50% - 38px);width:76px;height:76px;border:1px solid #d9b66e;transform:rotate(45deg);opacity:.65;z-index:-1}
+.intro-box:after{content:"";position:absolute;bottom:13px;left:50%;width:150px;height:14px;transform:translateX(-50%);opacity:.9;background:radial-gradient(ellipse at 50% 50%,#f0d18a 0 2px,transparent 3px),linear-gradient(90deg,transparent,#d5ad63 20%,#f1d58d 50%,#d5ad63 80%,transparent);clip-path:polygon(0 45%,38% 45%,50% 0,62% 45%,100% 45%,100% 60%,62% 60%,50% 100%,38% 60%,0 60%);z-index:-1}
 .intro-ganesh{width:94px;height:94px;margin:0 auto 4px;filter:drop-shadow(0 2px 12px #e8c77988)}
 .intro-box .kicker{font:600 10px 'DM Sans';letter-spacing:2.6px;text-transform:uppercase;color:#f3dca9;margin:7px 0 8px}
 .intro-box .names{font:clamp(60px,14vw,96px)/.9 'Great Vibes';color:#f8dda0;text-shadow:0 3px 2px #8d5c28,0 7px 18px #17020a;margin:5px 0 0;white-space:nowrap}
 .intro-ornament{width:min(270px,75%);height:24px;margin:8px auto 3px;color:#e6c77d}
 .intro-box .date{font-size:20px;color:#f9e9c7;margin:12px 0 0}
-.intro-garland{position:absolute;top:0;left:0;right:0;height:112px;display:flex;justify-content:space-between;pointer-events:none;padding:0 12px;z-index:3}
-.garland-drop{width:30px;height:100px;position:relative;border-left:2px solid #c49a48;border-right:2px solid #c49a48;border-radius:0 0 50% 50%;background:repeating-linear-gradient(180deg,#fff5d9 0 7px,#e6c88a 7px 10px,transparent 10px 13px);filter:drop-shadow(0 2px 4px #21030a);clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%)}
-.garland-drop:before,.garland-drop:after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:#d94a62;top:24px;left:7px;box-shadow:0 22px #e7b6a2,0 44px #d94a62}
-.garland-drop:after{top:12px;left:16px;background:#fff1d2;box-shadow:0 22px #fff1d2,0 44px #fff1d2}
-.intro-bell{position:absolute;top:76px;width:34px;height:62px;filter:drop-shadow(0 3px 4px #16020a);animation:bellSway 4s ease-in-out infinite;transform-origin:top center}
+.intro-garland{position:absolute;top:0;left:0;right:0;height:132px;display:flex;justify-content:space-around;pointer-events:none;padding:0 8px;z-index:3}
+.intro-garland:before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:linear-gradient(180deg,#f1d18a,#986322);border-bottom:1px solid #f8df9b;box-shadow:0 3px 8px #18020a}
+.intro-garland .garland-drop:nth-child(even){transform:translateY(8px)}.intro-garland .garland-drop:nth-child(3n){transform:translateY(2px)}
+.garland-drop{width:42px;height:116px;position:relative;border:0;background:linear-gradient(90deg,transparent 47%,#c49a48 49%,#f3d58a 51%,transparent 53%);filter:drop-shadow(0 2px 4px #21030a);clip-path:none}
+.garland-drop:before{content:"";position:absolute;inset:10px 0 0;background:
+radial-gradient(circle at 50% 7%,#fff9e9 0 6px,#e6c98f 7px 9px,transparent 10px),
+radial-gradient(circle at 27% 18%,#fff7df 0 5px,#d9b879 6px 8px,transparent 9px),
+radial-gradient(circle at 72% 18%,#fff7df 0 5px,#d9b879 6px 8px,transparent 9px),
+radial-gradient(circle at 50% 31%,#e95b72 0 7px,#9f1834 8px 10px,transparent 11px),
+radial-gradient(circle at 24% 43%,#fff8e5 0 5px,#dfc58f 6px 8px,transparent 9px),
+radial-gradient(circle at 76% 43%,#fff8e5 0 5px,#dfc58f 6px 8px,transparent 9px),
+radial-gradient(circle at 50% 57%,#fff3d9 0 6px,#d7b87c 7px 9px,transparent 10px),
+radial-gradient(circle at 50% 76%,#d94a63 0 7px,#8f1930 8px 10px,transparent 11px),
+radial-gradient(ellipse at 17% 60%,#668b42 0 5px,transparent 6px),
+radial-gradient(ellipse at 84% 70%,#668b42 0 5px,transparent 6px)}
+.garland-drop:after{content:"";position:absolute;bottom:-2px;left:calc(50% - 7px);width:14px;height:15px;background:linear-gradient(135deg,#fff0ca,#c08a39);clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 1px 2px #20030a)}
+.intro-bell{position:absolute;top:94px;width:34px;height:62px;filter:drop-shadow(0 3px 4px #16020a);animation:bellSway 4s ease-in-out infinite;transform-origin:top center}
 .intro-bell.left{left:18px}.intro-bell.right{right:18px;animation-delay:-1.6s}
 @keyframes bellSway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
 .envelope{width:min(340px,82vw);height:clamp(190px,29vh,238px);margin:clamp(16px,3vh,27px) auto 17px;position:relative;perspective:1100px;filter:drop-shadow(0 20px 20px #160208aa);cursor:pointer;isolation:isolate}
 .env-base{position:absolute;inset:0;border:2px solid #f0d28e;border-radius:5px;background:linear-gradient(135deg,#fff4d9,#d4b77d 48%,#f8e8c4);box-shadow:inset 0 0 0 5px #fff5dc,inset 0 0 0 7px #bd9552}
-.env-base:after{content:"";position:absolute;inset:12px;border:1px solid #c49b5b;opacity:.7;background:repeating-linear-gradient(135deg,transparent 0 10px,#c8a36a22 11px 12px)}
+.env-base:after{content:"";position:absolute;inset:12px;border:1px solid #c49b5b;opacity:.85;background:
+radial-gradient(ellipse at 50% 10%,transparent 0 12px,#c69b55 13px,transparent 14px),
+radial-gradient(ellipse at 10% 50%,transparent 0 12px,#c69b55 13px,transparent 14px),
+radial-gradient(ellipse at 90% 50%,transparent 0 12px,#c69b55 13px,transparent 14px),
+repeating-linear-gradient(45deg,transparent 0 12px,#c8a36a22 13px 14px),
+repeating-linear-gradient(-45deg,transparent 0 12px,#c8a36a22 13px 14px)}
 .env-paper{position:absolute;z-index:1;inset:7% 7%;background:repeating-linear-gradient(45deg,#fff8e8 0 5px,#f3e5c9 6px 7px);border:1px solid #caa66c;display:grid;place-items:center;color:#6c1327;font:42px 'Great Vibes';transition:transform 1s cubic-bezier(.2,.7,.2,1);box-shadow:inset 0 0 22px #b68c4c55}
-.env-paper:before{content:"";position:absolute;inset:8px;border:1px solid #c9a36b;outline:1px solid #e1c58c;outline-offset:3px}
+.env-paper:before{content:"";position:absolute;inset:8px;border:1px solid #c9a36b;outline:1px solid #e1c58c;outline-offset:3px;background:
+radial-gradient(ellipse at 50% 0%,transparent 0 18px,#d4ad70 19px,transparent 20px),
+radial-gradient(ellipse at 0% 50%,transparent 0 18px,#d4ad70 19px,transparent 20px),
+radial-gradient(ellipse at 100% 50%,transparent 0 18px,#d4ad70 19px,transparent 20px),
+repeating-linear-gradient(45deg,transparent 0 18px,#c59b5b18 19px 20px),
+repeating-linear-gradient(-45deg,transparent 0 18px,#c59b5b18 19px 20px)}
 .env-paper span{position:relative;z-index:2;text-shadow:0 1px #fff}
 .env-left,.env-right{position:absolute;z-index:3;inset:0;background:linear-gradient(140deg,#fff0ce,#c6a36b)}.env-left{clip-path:polygon(0 0,52% 50%,0 100%);filter:drop-shadow(2px 0 2px #8b673c)}.env-right{clip-path:polygon(100% 0,48% 50%,100% 100%)}
 .env-bottom{position:absolute;inset:0;z-index:4;background:linear-gradient(35deg,#c8a66d,#fff3d4 52%,#d0ad72);clip-path:polygon(0 100%,50% 42%,100% 100%);filter:drop-shadow(0 -2px 2px #a17a45)}
@@ -82,7 +104,7 @@ header{height:76px;position:sticky;top:0;z-index:40;display:flex;align-items:cen
 <div class="names">Parth & Teju</div>
 <svg class="intro-ornament" viewBox="0 0 270 24" aria-hidden="true"><path d="M5 12h93m74 0h93M98 12l18-7 19 7-19 7zM135 12l-12-9m12 9 12-9m-12 9-12 9m12-9 12 9" fill="none" stroke="#e8c879" stroke-width="1.4"/><circle cx="5" cy="12" r="2" fill="#e8c879"/><circle cx="265" cy="12" r="2" fill="#e8c879"/><path d="M135 3c-5 0-6 5 0 9 6-4 5-9 0-9z" fill="#e8c879"/></svg>
 <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open wedding invitation"><div class="env-base"></div><div class="env-paper"><span>With love, P & T</span></div><div class="env-left"></div><div class="env-right"></div><div class="env-bottom"></div><div class="env-flap"></div><div class="wax"><span>P&amp;T</span></div></div>
-<button class="open-button" id="openInvite"><span class="tap-hand">♧</span> TAP TO OPEN INVITATION</button>
+<button class="open-button" id="openInvite"><span class="tap-hand">☞</span> TAP TO OPEN INVITATION</button>
 <p class="date">15 February 2027</p></div></div>
 <div class="garlands"><span></span><span></span><span></span><span></span><span></span></div><div class="petals" aria-hidden="true"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i></div>
 <header><div class="brand"><span class="om">ॐ</span>Parth & Teju</div><nav class="nav"><button data-page="home" class="active">Home</button><button data-page="story">Our Story</button><button data-page="gallery">Gallery</button><button data-page="events">Events</button><button data-page="venue">Venue</button><button data-page="rsvp">RSVP</button></nav><button class="menu" id="menu" aria-label="Open menu">☰</button></header>
