@@ -38,7 +38,8 @@ radial-gradient(ellipse at 84% 70%,#668b42 0 5px,transparent 6px)}
 .intro-bell.left{left:18px}.intro-bell.right{right:18px;animation-delay:-1.6s}
 @keyframes bellSway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
 .envelope{width:min(340px,82vw);height:clamp(190px,29vh,238px);margin:clamp(16px,3vh,27px) auto 17px;position:relative;perspective:1100px;filter:drop-shadow(0 20px 20px #160208aa);cursor:pointer;isolation:isolate}
-.env-base{position:absolute;inset:0;border:2px solid #f0d28e;border-radius:5px;background:linear-gradient(135deg,#fff4d9,#d4b77d 48%,#f8e8c4);box-shadow:inset 0 0 0 5px #fff5dc,inset 0 0 0 7px #bd9552}
+.env-base{position:absolute;inset:0;border:2px solid #f0d28e;border-radius:5px;background:linear-gradient(135deg,#fff4d9,#d4b77d 48%,#f8e8c4);box-shadow:inset 0 0 0 5px #fff5dc,inset 0 0 0 7px #bd9552;overflow:hidden}
+.env-base:before{content:"";position:absolute;left:0;right:0;top:46%;height:9%;background:linear-gradient(180deg,#8c142a,#5d091a 48%,#a72d42);border-top:2px solid #e5c16f;border-bottom:2px solid #e5c16f;box-shadow:0 2px 8px #57300e66}
 .env-base:after{content:"";position:absolute;inset:12px;border:1px solid #c49b5b;opacity:.85;background:
 radial-gradient(ellipse at 50% 10%,transparent 0 12px,#c69b55 13px,transparent 14px),
 radial-gradient(ellipse at 10% 50%,transparent 0 12px,#c69b55 13px,transparent 14px),
@@ -53,14 +54,26 @@ radial-gradient(ellipse at 100% 50%,transparent 0 18px,#d4ad70 19px,transparent 
 repeating-linear-gradient(45deg,transparent 0 18px,#c59b5b18 19px 20px),
 repeating-linear-gradient(-45deg,transparent 0 18px,#c59b5b18 19px 20px)}
 .env-paper span{position:relative;z-index:2;text-shadow:0 1px #fff}
-.env-left,.env-right{position:absolute;z-index:3;inset:0;background:linear-gradient(140deg,#fff0ce,#c6a36b)}.env-left{clip-path:polygon(0 0,52% 50%,0 100%);filter:drop-shadow(2px 0 2px #8b673c)}.env-right{clip-path:polygon(100% 0,48% 50%,100% 100%)}
-.env-bottom{position:absolute;inset:0;z-index:4;background:linear-gradient(35deg,#c8a66d,#fff3d4 52%,#d0ad72);clip-path:polygon(0 100%,50% 42%,100% 100%);filter:drop-shadow(0 -2px 2px #a17a45)}
-.env-flap{position:absolute;inset:0;z-index:5;background:linear-gradient(180deg,#fff3d7,#c5a067);clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform 1s cubic-bezier(.2,.7,.2,1);backface-visibility:hidden;filter:drop-shadow(0 3px 3px #77552e)}
-.wax{position:absolute;z-index:6;left:50%;top:59%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:5px double #f0d28a;background:radial-gradient(circle at 30% 25%,#a82b43,#4a0817 75%);display:grid;place-items:center;color:#f3d68d;font:29px 'Great Vibes';box-shadow:0 4px 10px #34051088,inset 0 0 0 4px #7c2030;transition:opacity .3s,transform .4s}
+.env-left,.env-right{position:absolute;z-index:3;inset:0;background:
+radial-gradient(ellipse at 12% 50%,transparent 0 13px,#c69a54 14px,transparent 15px),
+radial-gradient(ellipse at 88% 50%,transparent 0 13px,#c69a54 14px,transparent 15px),
+repeating-linear-gradient(135deg,transparent 0 9px,#c39b5e22 10px 11px),
+linear-gradient(140deg,#fff4dc,#d8bb83 60%,#f9ebca)}
+.env-left{clip-path:polygon(0 0,52% 50%,0 100%);filter:drop-shadow(2px 0 2px #8b673c)}.env-right{clip-path:polygon(100% 0,48% 50%,100% 100%)}
+.env-bottom{position:absolute;inset:0;z-index:4;background:
+repeating-linear-gradient(45deg,transparent 0 10px,#b98e4e22 11px 12px),
+linear-gradient(35deg,#c8a66d,#fff3d4 52%,#d0ad72);clip-path:polygon(0 100%,50% 42%,100% 100%);filter:drop-shadow(0 -2px 2px #a17a45)}
+.env-bottom:after{content:"";position:absolute;left:10%;right:10%;bottom:8%;height:1px;background:linear-gradient(90deg,transparent,#c99f5c,transparent)}
+.env-flap{position:absolute;inset:0;z-index:5;background:
+radial-gradient(ellipse at 50% 5%,transparent 0 20px,#c59b5b 21px,transparent 22px),
+repeating-linear-gradient(45deg,transparent 0 10px,#c8a36a20 11px 12px),
+linear-gradient(180deg,#fff5dc,#d4b77d);clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform 1s cubic-bezier(.2,.7,.2,1);backface-visibility:hidden;filter:drop-shadow(0 3px 3px #77552e)}
+.wax{position:absolute;z-index:6;left:50%;top:59%;transform:translate(-50%,-50%);width:80px;height:80px;border-radius:50%;border:5px double #f0d28a;background:radial-gradient(circle at 30% 25%,#a82b43,#4a0817 75%);display:grid;place-items:center;color:#f3d68d;font:29px 'Great Vibes';box-shadow:0 4px 10px #34051088,inset 0 0 0 4px #7c2030;transition:opacity .3s,transform .4s}
 .wax:before{content:"";position:absolute;inset:7px;border:1px solid #e6c47a;border-radius:50%}.wax span{position:relative}
 .envelope:hover .wax{transform:translate(-50%,-50%) scale(1.05)}
 .envelope.open .env-flap{transform:rotateX(180deg)}.envelope.open .env-paper{transform:translateY(-112px)}.envelope.open .wax{opacity:0;transform:translate(-50%,-50%) scale(.5)}
-.tap{font:600 10px 'DM Sans';letter-spacing:3px;color:#ffe8b8}.tap-hand{display:block;font-size:27px;line-height:1;margin-bottom:5px;animation:tapPulse 1.5s ease-in-out infinite}@keyframes tapPulse{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.tap{font:600 10px 'DM Sans';letter-spacing:3px;color:#ffe8b8}.tap-hand{display:block;width:34px;height:32px;margin:0 auto 5px;animation:tapPulse 1.5s ease-in-out infinite}
+.tap-hand svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 1px 2px #4a0915)}@keyframes tapPulse{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 .open-button{background:linear-gradient(130deg,#9b263c,#4b0818);color:#ffedc1;border:1px solid #e9c779;padding:13px 24px;box-shadow:0 5px 15px #22030a77;font:600 10px 'DM Sans';letter-spacing:2px;text-transform:uppercase}
 .intro-petal{position:absolute;width:11px;height:18px;border-radius:90% 0 90% 0;background:linear-gradient(135deg,#ffd1c2,#d52c52);opacity:.8;filter:drop-shadow(0 1px 3px #17020a);animation:introFall linear infinite;pointer-events:none}
 .intro-petal.p1{left:7%;top:-25px;animation-duration:10s}.intro-petal.p2{left:23%;top:-45px;animation-duration:13s;animation-delay:-5s}.intro-petal.p3{left:72%;top:-25px;animation-duration:11s;animation-delay:-7s}.intro-petal.p4{left:91%;top:-50px;animation-duration:14s;animation-delay:-3s}
@@ -104,7 +117,7 @@ header{height:76px;position:sticky;top:0;z-index:40;display:flex;align-items:cen
 <div class="names">Parth & Teju</div>
 <svg class="intro-ornament" viewBox="0 0 270 24" aria-hidden="true"><path d="M5 12h93m74 0h93M98 12l18-7 19 7-19 7zM135 12l-12-9m12 9 12-9m-12 9-12 9m12-9 12 9" fill="none" stroke="#e8c879" stroke-width="1.4"/><circle cx="5" cy="12" r="2" fill="#e8c879"/><circle cx="265" cy="12" r="2" fill="#e8c879"/><path d="M135 3c-5 0-6 5 0 9 6-4 5-9 0-9z" fill="#e8c879"/></svg>
 <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open wedding invitation"><div class="env-base"></div><div class="env-paper"><span>With love, P & T</span></div><div class="env-left"></div><div class="env-right"></div><div class="env-bottom"></div><div class="env-flap"></div><div class="wax"><span>P&amp;T</span></div></div>
-<button class="open-button" id="openInvite"><span class="tap-hand">☞</span> TAP TO OPEN INVITATION</button>
+<button class="open-button" id="openInvite"><span class="tap-hand"><svg viewBox="0 0 40 36" aria-hidden="true"><path d="M13 17V7a3 3 0 0 1 6 0v8-10a3 3 0 0 1 6 0v10-7a3 3 0 0 1 6 0v10-4a3 3 0 0 1 6 0v10c0 7-5 11-12 11h-5c-4 0-6-2-8-5l-6-8a3 3 0 0 1 5-4l4 5" fill="none" stroke="#ffe9b3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 5l-2-3m10 2-1-4" stroke="#ffe9b3" stroke-width="1.8" stroke-linecap="round"/></svg></span> TAP TO OPEN INVITATION</button>
 <p class="date">15 February 2027</p></div></div>
 <div class="garlands"><span></span><span></span><span></span><span></span><span></span></div><div class="petals" aria-hidden="true"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i></div>
 <header><div class="brand"><span class="om">ॐ</span>Parth & Teju</div><nav class="nav"><button data-page="home" class="active">Home</button><button data-page="story">Our Story</button><button data-page="gallery">Gallery</button><button data-page="events">Events</button><button data-page="venue">Venue</button><button data-page="rsvp">RSVP</button></nav><button class="menu" id="menu" aria-label="Open menu">☰</button></header>
